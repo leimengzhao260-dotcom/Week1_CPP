@@ -1,0 +1,6 @@
+
+# Compiled executable files
+*.exe
+
+# VS Code local configuration
+.vscode/
